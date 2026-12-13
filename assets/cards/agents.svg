@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="138" viewBox="0 0 440 138" role="img" aria-label="Claude Code agents">
+  <rect x="0.5" y="0.5" width="439" height="137" rx="10" fill="#0F2A4A" stroke="#2A5687"/>
+  <rect x="0.5" y="0.5" width="5" height="137" rx="2.5" fill="#E8C468"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <g transform="translate(24,22)" fill="none" stroke="#8DB3D9" stroke-width="1.5"><rect x="0" y="0" width="14" height="16" rx="2"/><line x1="4" y1="5" x2="10" y2="5"/><line x1="4" y1="9" x2="10" y2="9"/></g>
+    <text x="46" y="36" fill="#FFFFFF" font-size="18" font-weight="700">Claude Code agents</text>
+    <text x="24" y="64" fill="#C9DAEC" font-size="13.5">Scaffold for AI-assisted research software:</text>
+    <text x="24" y="84" fill="#C9DAEC" font-size="13.5">spec-driven development, subagents and hooks.</text>
+    <rect x="24" y="100" width="95" height="22" rx="11" fill="#1E4A7A"/><text x="71.5" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">Claude Code</text><rect x="127" y="100" width="89" height="22" rx="11" fill="#1E4A7A"/><text x="171.5" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">LLM agents</text><rect x="224" y="100" width="40" height="22" rx="11" fill="#1E4A7A"/><text x="244" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">SDD</text>
+  </g>
+</svg>
