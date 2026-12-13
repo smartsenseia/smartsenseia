@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Ramon de Paoli Mendes — AI, control systems and process engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1F3C"/>
+      <stop offset="1" stop-color="#14365F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8DB3D9" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8DB3D9" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8DB3D9" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#8DB3D9" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#grid)"/>
+  <!-- flowing lines (membrane / signal motif) -->
+  <g fill="none" stroke="url(#line)" stroke-width="1.5">
+    <path d="M0 214 C 200 196, 400 236, 600 214 S 1000 196, 1200 214"/>
+    <path d="M0 228 C 200 210, 400 250, 600 228 S 1000 210, 1200 228"/>
+    <path d="M0 242 C 200 224, 400 264, 600 242 S 1000 224, 1200 242"/>
+  </g>
+  <!-- small network motif on the right -->
+  <g stroke="#8DB3D9" stroke-opacity="0.35" stroke-width="1.2" fill="#8DB3D9" fill-opacity="0.55">
+    <line x1="960" y1="58" x2="1040" y2="40"/><line x1="960" y1="58" x2="1040" y2="92"/>
+    <line x1="1040" y1="40" x2="1120" y2="66"/><line x1="1040" y1="92" x2="1120" y2="66"/>
+    <line x1="960" y1="58" x2="1040" y2="144"/><line x1="1040" y1="144" x2="1120" y2="66"/>
+    <line x1="1040" y1="92" x2="1120" y2="122"/><line x1="1040" y1="144" x2="1120" y2="122"/>
+    <circle cx="960" cy="58" r="5"/><circle cx="1040" cy="40" r="5"/><circle cx="1040" cy="92" r="5"/>
+    <circle cx="1040" cy="144" r="5"/><circle cx="1120" cy="66" r="6" fill="#E8C468" fill-opacity="0.9" stroke="none"/>
+    <circle cx="1120" cy="122" r="5"/>
+  </g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="98" fill="#FFFFFF" font-size="44" font-weight="700" letter-spacing="0.3">Ramon de Paoli Mendes</text>
+    <rect x="64" y="116" width="56" height="3" rx="1.5" fill="#E8C468"/>
+    <text x="64" y="152" fill="#C9DAEC" font-size="20">Postdoctoral Researcher · Mechanical Engineering Program (PEM) · COPPE/UFRJ</text>
+    <text x="64" y="182" fill="#8DB3D9" font-size="16" letter-spacing="1.2">ARTIFICIAL INTELLIGENCE  ·  CONTROL SYSTEMS  ·  MEMBRANE DISTILLATION  ·  OIL &amp; GAS</text>
+  </g>
+</svg>
