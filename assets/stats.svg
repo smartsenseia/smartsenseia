@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="GitHub activity">
+  <rect x="0.5" y="0.5" width="419" height="199" rx="10" fill="#0F2A4A" stroke="#2A5687"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="24" y="36" fill="#FFFFFF" font-size="17" font-weight="700">GitHub activity</text>
+    <rect x="24" y="46" width="40" height="3" rx="1.5" fill="#E8C468"/>
+    <text x="24" y="84" fill="#C9DAEC" font-size="14">Contributions (last 12 months)</text><text x="396" y="84" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="end">49</text><text x="24" y="114" fill="#C9DAEC" font-size="14">Commits (last 12 months)</text><text x="396" y="114" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="end">35</text><text x="24" y="144" fill="#C9DAEC" font-size="14">Public repositories</text><text x="396" y="144" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="end">12</text><text x="24" y="174" fill="#C9DAEC" font-size="14">Stars earned</text><text x="396" y="174" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="end">0</text>
+  </g>
+</svg>
