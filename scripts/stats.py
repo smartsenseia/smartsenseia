@@ -12,6 +12,8 @@ USER = os.environ.get("GH_USER", "smartsenseia")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 EXCLUDE_REPOS = {USER}  # the profile repo itself
 FONT = "'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+# Languages that only show up because of vendored dependencies (e.g. a committed venv)
+EXCLUDE_LANGS = {"C", "C++", "Cython", "Fortran", "Batchfile", "PowerShell", "Meson"}
 PALETTE = ["#E8C468", "#8DB3D9", "#5FA8A0", "#C98B6B", "#A78BCB", "#7F8FA6"]
 
 
@@ -81,12 +83,18 @@ def stats_svg(d):
 
 
 def languages_svg(d):
+    # Each repository counts equally: average of per-repository language shares.
+    # This keeps one huge repository from dominating the chart.
     totals = {}
     for n in d["repositories"]["nodes"]:
         if n["name"] in EXCLUDE_REPOS:
             continue
-        for e in n["languages"]["edges"]:
-            totals[e["node"]["name"]] = totals.get(e["node"]["name"], 0) + e["size"]
+        edges = [e for e in n["languages"]["edges"] if e["node"]["name"] not in EXCLUDE_LANGS]
+        size = sum(e["size"] for e in edges)
+        if not size:
+            continue
+        for e in edges:
+            totals[e["node"]["name"]] = totals.get(e["node"]["name"], 0) + e["size"] / size
     top = sorted(totals.items(), key=lambda kv: -kv[1])[:6]
     total = sum(v for _, v in top) or 1
     # stacked bar
