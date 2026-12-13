@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="138" viewBox="0 0 440 138" role="img" aria-label="MDIS · TRL 4">
+  <rect x="0.5" y="0.5" width="439" height="137" rx="10" fill="#0F2A4A" stroke="#2A5687"/>
+  <rect x="0.5" y="0.5" width="5" height="137" rx="2.5" fill="#E8C468"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <g transform="translate(24,22)" fill="none" stroke="#8DB3D9" stroke-width="1.5"><rect x="0" y="0" width="14" height="16" rx="2"/><line x1="4" y1="5" x2="10" y2="5"/><line x1="4" y1="9" x2="10" y2="9"/></g>
+    <text x="46" y="36" fill="#FFFFFF" font-size="18" font-weight="700">MDIS · TRL 4</text>
+    <text x="24" y="64" fill="#C9DAEC" font-size="13.5">Lab-scale AGMD supervision: Modbus acquisition,</text>
+    <text x="24" y="84" fill="#C9DAEC" font-size="13.5">GOR/SEC/flux KPIs, alarms, camera and dashboard.</text>
+    <rect x="24" y="100" width="61" height="22" rx="11" fill="#1E4A7A"/><text x="54.5" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">Python</text><rect x="93" y="100" width="61" height="22" rx="11" fill="#1E4A7A"/><text x="123.5" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">Modbus</text><rect x="162" y="100" width="61" height="22" rx="11" fill="#1E4A7A"/><text x="192.5" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">Docker</text><rect x="231" y="100" width="54" height="22" rx="11" fill="#1E4A7A"/><text x="258" y="115" text-anchor="middle" fill="#C9DAEC" font-size="11.5">React</text>
+  </g>
+</svg>
